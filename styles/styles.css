@@ -1,0 +1,55 @@
+* {
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #12151e;
+    color: #e2e8f0;
+
+    span {
+        color: #38bdf8;
+    }
+}
+
+.container {
+    background-color: #1e293b;
+    border: 2px solid #334155;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px 400px;
+}
+
+.formulario {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.busqueda{
+    width: 75%;
+}
+
+h2 {
+    color: #f8fafc;
+    display: flex;
+    justify-content: center;
+}
+
+header {
+    display: flex;
+    justify-content: baseline;
+
+    span {
+        color: #38bdf8;
+    }
+}
+
+footer {
+     display: flex;
+     justify-content: center;
+     align-items: end;
+}
+
+main{
+     height: 415px;
+}

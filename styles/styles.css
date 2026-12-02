@@ -37,10 +37,16 @@ h2 {
 
 header {
     display: flex;
-    justify-content: baseline;
+    justify-content: space-between;
 
     span {
         color: #38bdf8;
+    }
+    ul{
+        display: flex;
+        gap: 15px;
+        list-style: none;
+        margin-left: 20px;
     }
 }
 
